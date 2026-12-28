@@ -1,1 +1,3 @@
+login status: Pending
+login status: rejected
 login status: Approved
